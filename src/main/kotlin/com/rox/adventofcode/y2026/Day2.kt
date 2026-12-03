@@ -68,7 +68,7 @@ private fun solutionB(program: String): Any {
     var solutionProgram = ""
     var travelled = 0
 
-    for (steps in programOptions.indices){
+    programOptions.indices.forEach { _ ->
         //Map of instruction to distance from current, ordered, first selected
         val bestOption = programOptions.map { programInstruction ->
             programInstruction to distanceLookup[currentLocation][k.getValue(

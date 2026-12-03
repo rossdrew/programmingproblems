@@ -18,7 +18,7 @@ fun main() {
 private fun solutionA(input: String): Any {
     val rows = input.split('\n')
 
-    return input
+    return "Not implemented yet"
 }
 
 /**
@@ -28,6 +28,6 @@ private fun solutionA(input: String): Any {
 private fun solutionB(input: String): Any {
     val rows = input.split('\n')
 
-    return input
+    return "Not implemented yet"
 }
 
